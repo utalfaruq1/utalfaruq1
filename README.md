@@ -1,4 +1,6 @@
 ## Hi there 👋
+## Its nice learning version control
+## I am hoping to collaborate with more people on this project
 
 <!--
 **utalfaruq1/utalfaruq1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
